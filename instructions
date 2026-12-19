@@ -1,0 +1,5 @@
+cd Downloads
+
+
+
+python convert_edit.py мой_едит.mp4 --flash-budget 200000 --out edit_frames.h
